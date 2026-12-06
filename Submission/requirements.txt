@@ -1,0 +1,10 @@
+# Analysis, figures and report generation.
+# Data preparation (scripts/prepare_data.py) uses the Python standard library only.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+python-docx>=1.1
+
+# Slide deck generation
+python-pptx>=1.0
+Pillow>=10

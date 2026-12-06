@@ -1,0 +1,8 @@
+Video demonstration link: TODO
+
+Before submission:
+1. Record a 5-8 minute screen video covering the paper, mechanism, implementation,
+   correctness checks and results. Use presentation/PGM_Index_Track2_Speaker_Script.md.
+2. Upload to Google Drive / OneDrive / Dropbox and set access to "anyone with the link".
+3. Paste the link here and in the report's "Links to Deliverables" section.
+4. Re-export the report PDF and rename report/XXXX-report.pdf to <group-id>-report.pdf.

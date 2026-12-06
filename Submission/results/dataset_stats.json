@@ -1,0 +1,56 @@
+{
+  "uniform_1m": {
+    "path": "data/uniform_1m.bin",
+    "n": 1000000,
+    "min": 143654546,
+    "max": 281474531809586,
+    "distinct": 1000000,
+    "duplicates": 0,
+    "sha256": "dc000e22e1f5f945c66ed1a8205b7d505033efdaef66df04e43a094423dd2d42"
+  },
+  "uniform_10m": {
+    "path": "data/uniform_10m.bin",
+    "n": 10000000,
+    "min": 10665282,
+    "max": 281474973350741,
+    "distinct": 10000000,
+    "duplicates": 0,
+    "sha256": "5971284d68c352ae4aec45551d8d9ec0b536a768a1010ca84abc38568f31f675"
+  },
+  "lognormal_1m": {
+    "path": "data/lognormal_1m.bin",
+    "n": 1000000,
+    "min": 4365907,
+    "max": 102008490482,
+    "distinct": 999607,
+    "duplicates": 393,
+    "sha256": "32eda579e2750edf3560976a9920e88927c0a73e4d0db25088b4f51a11aa0ca5"
+  },
+  "lognormal_10m": {
+    "path": "data/lognormal_10m.bin",
+    "n": 10000000,
+    "min": 3115098,
+    "max": 105806275057,
+    "distinct": 9962792,
+    "duplicates": 37208,
+    "sha256": "b653f19324adc842c229a3016ccc9e94eeabcab5a927cc157fe361d9d392c0e6"
+  },
+  "wiki_1m": {
+    "path": "data/wiki_1m.bin",
+    "n": 1000000,
+    "min": 979672113,
+    "max": 1216240436,
+    "distinct": 999816,
+    "duplicates": 184,
+    "sha256": "76b7ac027af87ab6545c0bc8669bde0466f4ad5e1e57bf8e4cec8ae5dc71d9eb"
+  },
+  "wiki_10m": {
+    "path": "data/wiki_10m.bin",
+    "n": 10000000,
+    "min": 979672113,
+    "max": 1216240436,
+    "distinct": 9997577,
+    "duplicates": 2423,
+    "sha256": "c5ebf09ad57e7f85ace725c98790758c5e89fd73c3d7fb18bb17b899b0772abe"
+  }
+}

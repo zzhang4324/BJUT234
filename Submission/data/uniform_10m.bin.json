@@ -1,0 +1,15 @@
+{
+  "kind": "synthetic",
+  "distribution": "uniform",
+  "seed": 555,
+  "parameters": {
+    "bits": 48,
+    "replacement": true
+  },
+  "output": "uniform_10m.bin",
+  "output_records": 10000000,
+  "output_bits": 64,
+  "format": "little endian: uint64 count then sorted uint64 keys",
+  "python": "3.15.2",
+  "sha256": "5971284d68c352ae4aec45551d8d9ec0b536a768a1010ca84abc38568f31f675"
+}

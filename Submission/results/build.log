@@ -1,0 +1,33 @@
+# Clean build from scratch (build_from_clean)
+# 2026-12-05T14:10:50Z
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/msys64/ucrt64/bin/c++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (9.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Lenovo/Desktop/5003-Project/pgm-repro/build_from_clean
+[1/22] Building CXX object CMakeFiles/pgmrepro_core.dir/src/pgm_bin.cpp.obj
+[2/22] Building CXX object CMakeFiles/pgmrepro_core.dir/src/pgm_rec.cpp.obj
+[3/22] Building CXX object CMakeFiles/pgmrepro_core.dir/src/keys_io.cpp.obj
+[4/22] Building CXX object CMakeFiles/bench_lower_bound.dir/bench/bench_lower_bound.cpp.obj
+[5/22] Building CXX object CMakeFiles/bench_pgm_bin.dir/bench/bench_pgm_bin.cpp.obj
+[6/22] Building CXX object CMakeFiles/bench_pgm_rec.dir/bench/bench_pgm_rec.cpp.obj
+[7/22] Building CXX object CMakeFiles/pgmrepro_core.dir/src/pla.cpp.obj
+[8/22] Building CXX object CMakeFiles/pgmrepro_core.dir/src/query_gen.cpp.obj
+[9/22] Building CXX object CMakeFiles/test_lower_bound.dir/tests/test_lower_bound.cpp.obj
+[10/22] Building CXX object CMakeFiles/test_pla_oracle.dir/tests/test_pla_oracle.cpp.obj
+[11/22] Building CXX object CMakeFiles/test_keys_io.dir/tests/test_keys_io.cpp.obj
+[12/22] Building CXX object CMakeFiles/test_pgm_rec.dir/tests/test_pgm_rec.cpp.obj
+[13/22] Building CXX object CMakeFiles/test_pla.dir/tests/test_pla.cpp.obj
+[14/22] Linking CXX static library libpgmrepro_core.a
+[15/22] Linking CXX executable test_pla.exe
+[16/22] Linking CXX executable test_lower_bound.exe
+[17/22] Linking CXX executable test_pgm_rec.exe
+[18/22] Linking CXX executable test_keys_io.exe
+[19/22] Linking CXX executable test_pla_oracle.exe
+[20/22] Linking CXX executable bench_lower_bound.exe
+[21/22] Linking CXX executable bench_pgm_bin.exe
+[22/22] Linking CXX executable bench_pgm_rec.exe

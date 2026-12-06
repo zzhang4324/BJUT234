@@ -1,0 +1,15 @@
+Test project C:/Users/Lenovo/Desktop/5003-Project/pgm-repro/build
+    Start 1: test_keys_io
+1/5 Test #1: test_keys_io .....................   Passed    0.36 sec
+    Start 2: test_lower_bound
+2/5 Test #2: test_lower_bound .................   Passed    0.35 sec
+    Start 3: test_pla
+3/5 Test #3: test_pla .........................   Passed    0.40 sec
+    Start 4: test_pgm_rec
+4/5 Test #4: test_pgm_rec .....................   Passed    0.40 sec
+    Start 5: test_pla_oracle
+5/5 Test #5: test_pla_oracle ..................   Passed    0.37 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =   1.89 sec

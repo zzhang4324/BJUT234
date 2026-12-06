@@ -1,0 +1,14 @@
+{
+  "kind": "SOSD fixed-rank sample",
+  "input_file": "wiki_ts_200M_uint64",
+  "input_records": 200000000,
+  "input_bits": 64,
+  "rule": "floor(i*(N-1)/(n-1)); N//2 for n=1",
+  "input_checksum_note": "Verify decompressed input MD5 against SOSD download.sh separately.",
+  "output": "wiki_10m.bin",
+  "output_records": 10000000,
+  "output_bits": 64,
+  "format": "little endian: uint64 count then sorted uint64 keys",
+  "python": "3.15.2",
+  "sha256": "c5ebf09ad57e7f85ace725c98790758c5e89fd73c3d7fb18bb17b899b0772abe"
+}
